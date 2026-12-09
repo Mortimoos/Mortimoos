@@ -1,4 +1,4 @@
-# Cybersecurity | Software Engineering | Creative Technology ![Profile views](https://komarev.com/ghpvc/?username=mortimoos&color=dc143c&style=flat-square&label=Profile+views)
+# Cybersecurity | Software Engineering | Digital Artist ![Profile views](https://komarev.com/ghpvc/?username=mortimoos&color=dc143c&style=flat-square&label=Profile+views)
 
 Hey, I'm Mort. I'm a **cybersecurity professional and Certified Ethical Hacker (CEH)** with a background in software engineering, quality assurance and information security.
 
