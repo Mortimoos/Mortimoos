@@ -32,7 +32,3 @@ Digital illustration, low-poly modelling and 3D printing. Explore my portfolio a
 ![Clip Studio Paint](https://img.shields.io/badge/Clip%20Studio%20Paint-263449?style=flat-square)
 ![Blender](https://img.shields.io/badge/Blender-263449?style=flat-square&logo=blender&logoColor=white)
 ![Bambu Lab](https://img.shields.io/badge/Bambu%20Lab-263449?style=flat-square)
-
-## GitHub Activity
-
-![GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mortimoos&theme=github-compact&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days)
