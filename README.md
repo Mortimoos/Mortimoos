@@ -21,10 +21,6 @@ I use AI for research, security testing, automation and development, with an emp
 ![Claude](https://img.shields.io/badge/Claude-263449?style=flat-square)
 ![Artex](https://img.shields.io/badge/Artex-263449?style=flat-square)
 
-## Featured Projects
-
-- **[CSP-HSV](https://github.com/Mortimoos/CSP-HSV)** — A custom HSV and OKLCH color picker for Clip Studio Paint.
-
 ## Creative Work
 
 Digital illustration, low-poly modelling and 3D printing. Explore my portfolio at **[Neodemonica](https://neodemonica.com)**.
