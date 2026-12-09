@@ -1,8 +1,12 @@
-# 🔮 About me:
+# Hey, I’m Mort 👋
 
+I work in cybersecurity and build small tools for things I do a lot. Outside of tech, I draw, make low-poly models, and 3D print.
 
-- 🔭 I’m currently working on University
-- 🌠 IT & Cybersec. Also art in my free time!
+## Featured project
+
+**[CSP-HSV](https://github.com/Mortimoos/CSP-HSV)** · An HSV color picker I built for my Clip Studio Paint workflow.
+
+[Art & portfolio](https://neodemonica.com)
 
 
 ## 👻 Tech Stack:
