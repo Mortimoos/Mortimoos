@@ -1,37 +1,28 @@
-# Hey, I’m Mort 👋
+# Mort
 
-I work in cybersecurity and build small tools for things I do a lot. Outside of tech, I draw, make low-poly models, and 3D print.
+**Cybersecurity professional | Web application security & network security**
 
-## Featured project
+I have hands-on experience in web application penetration testing, with a background in full-stack development and QA. I’m now building deeper expertise in firewalls, VPNs, and secure system configuration.
 
-**[CSP-HSV](https://github.com/Mortimoos/CSP-HSV)** · An HSV color picker I built for my Clip Studio Paint workflow.
+## Security & Networking
 
-[Art & portfolio](https://neodemonica.com)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-263449?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-263449?style=flat-square&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-263449?style=flat-square&logo=linux&logoColor=white)
 
+## Automation & DevSecOps
 
-## 👻 Tech Stack:
+![Python](https://img.shields.io/badge/Python-263449?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-263449?style=flat-square&logo=docker&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-263449?style=flat-square&logo=gitlab&logoColor=white)
 
-![Vivaldi](https://img.shields.io/badge/Vivaldi-EF3939?style=for-the-badge&logo=Vivaldi&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) 
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![Windows 11](https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white) 
-![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
+## Featured work
 
----
+- **[CSP-HSV](https://github.com/Mortimoos/CSP-HSV)** · An HSV color picker I built for my Clip Studio Paint workflow.
+- **[Neodemonica](https://neodemonica.com)** · My illustration and 3D portfolio.
 
-![](https://komarev.com/ghpvc/?username=mortimoos&color=dc143c&style=for-the-badge)
+## GitHub activity
 
---- 
+![GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mortimoos&theme=github-compact&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days)
+
+![Profile views](https://komarev.com/ghpvc/?username=mortimoos&color=dc143c&style=flat-square&label=Profile+views)
